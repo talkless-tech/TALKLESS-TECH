@@ -25,20 +25,20 @@
 
 ## 👋 𝗔𝗯𝗼𝘂𝘁 𝗠𝗲
 
-I am **TALKLESS**, developer behind **TALKLESS TECH** — building products customers can trust: fast pairing, isolated sessions, stable bots and real support.
+<div align="center">
 
-- 🤖 **Prem-xmd Bot** — 311 commands, autoview, autolike, autotyping, autorecording
-- 🔗 **Pairing** — custom code, **4 minutes** to enter, SESSION_ID private chat only
-- 🚀 **Deploy Hub** — 25 coins, 20-day runtime, live countdown, support inbox
-- 📺 **TALKLESS TV** — **138 live channels**: Kenya, Africa, News, Sports, ⚽ Football, Movies, Gospel
-- 🎬 **Movies & Shows** — search all, trailers, cast, watch/download legal catalogue
-- 🎵 **Music Hub** — songs, mixes, videos, clips, Scroll reels, downloads
-- ⚽ **Football** — live results, scorers, cards, lineups, **live league table**
-- 🧠 **TALKLESS AI** — Kiswahili/English chat, voice input & read-aloud
-- 📲 **Android App** — floating TV over app sections, update prompt
-- ⚡ **API Hub** — developer APIs, live testers, ready bot commands
-- 🖥️ **Panel** — bot hosting servers for customers
-- 📚 **talkless-baileys** — WhatsApp library, status view/react helpers
+### 👑 𝗧𝗔𝗟𝗞𝗟𝗘𝗦𝗦 𝗧𝗘𝗖𝗛 🇰🇪
+
+**Kenya developer building WhatsApp bots, websites, TV, music, movies, AI & apps.**
+
+⚡ 𝗙𝗮𝘀𝘁 &nbsp;•&nbsp; ✨ 𝗦𝗺𝗮𝗿𝘁 &nbsp;•&nbsp; 💰 𝗔𝗳𝗳𝗼𝗿𝗱𝗮𝗯𝗹𝗲
+
+🤖 Bots &nbsp;•&nbsp; 🌐 Websites &nbsp;•&nbsp; 📺 TV &nbsp;•&nbsp; 🎵 Music &nbsp;•&nbsp; 🎬 Movies &nbsp;•&nbsp; 🧠 AI &nbsp;•&nbsp; 📲 Apps
+
+*Talk less. Build more.* 🚀
+
+</div>
+
 
 ## 🌐 𝗟𝗶𝘃𝗲 𝗣𝗹𝗮𝘁𝗳𝗼𝗿𝗺𝘀
 
