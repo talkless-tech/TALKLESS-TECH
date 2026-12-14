@@ -29,9 +29,7 @@
 
 ### 👑 𝗧𝗔𝗟𝗞𝗟𝗘𝗦𝗦 𝗧𝗘𝗖𝗛 🇰🇪
 
-**Kenya developer building WhatsApp bots, websites, TV, music, movies, AI & apps.**
-
-⚡ 𝗙𝗮𝘀𝘁 &nbsp;•&nbsp; ✨ 𝗦𝗺𝗮𝗿𝘁 &nbsp;•&nbsp; 💰 𝗔𝗳𝗳𝗼𝗿𝗱𝗮𝗯𝗹𝗲
+**TALKLESS TECH building WhatsApp bots, websites, TV, music, movies, AI & apps.**
 
 🤖 Bots &nbsp;•&nbsp; 🌐 Websites &nbsp;•&nbsp; 📺 TV &nbsp;•&nbsp; 🎵 Music &nbsp;•&nbsp; 🎬 Movies &nbsp;•&nbsp; 🧠 AI &nbsp;•&nbsp; 📲 Apps
 
