@@ -6,13 +6,14 @@
 
 ### 🤖 WhatsApp Bots • 📺 Live TV • 🎬 Movies • 🎵 Music • 🧠 AI • ⚡ APIs
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=700&color=D4AF37&center=true&vCenter=true&width=720&lines=Building+WhatsApp+bots+from+Kenya+%F0%9F%87%B0%F0%9F%87%AA;311+commands+%E2%80%A2+Autoview+%E2%80%A2+Autolike+%E2%80%A2+Autotyping;138+Live+TV+channels+%E2%80%A2+Movies+%E2%80%A2+Football;Pair+%E2%86%92+Deploy+%E2%86%92+Bot+Online+in+minutes" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=700&color=D4AF37&center=true&vCenter=true&width=720&lines=Building+WhatsApp+bots+from+Kenya+%F0%9F%87%B0%F0%9F%87%AA;311+commands+%E2%80%A2+Autoview+%E2%80%A2+Autolike+%E2%80%A2+Autotyping;332+Live+TV+channels+%E2%80%A2+Movies+%E2%80%A2+Football;Pair+%E2%86%92+Deploy+%E2%86%92+Bot+Online+in+minutes" alt="Typing SVG"/>
 
 [![Pair Bot](https://img.shields.io/badge/🔗_PAIR_BOT-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://pair.talkless.co.ke)
 [![Deploy Hub](https://img.shields.io/badge/🚀_DEPLOY_HUB-7C3AED?style=for-the-badge)](https://hub.talkless.co.ke)
 [![Music TV Movies AI](https://img.shields.io/badge/📺_TV_•_MOVIES_•_MUSIC_•_AI-D4AF37?style=for-the-badge)](https://music.talkless.co.ke)
 [![API Hub](https://img.shields.io/badge/⚡_API_HUB-0EA5E9?style=for-the-badge)](https://api.talkless.co.ke)
-[![Panel](https://img.shields.io/badge/🖥️_PANEL-F59E0B?style=for-the-badge)](https://panel.talkless.co.ke)
+[![Bot Hosting](https://img.shields.io/badge/🤖_BOT_HOSTING-16A34A?style=for-the-badge)](https://hosting.talkless.co.ke)
+[![Lyrics](https://img.shields.io/badge/🎤_LYRICS-F59E0B?style=for-the-badge)](https://lyrics-web.talkless.cv)
 [![App](https://img.shields.io/badge/📲_ANDROID_APP-111827?style=for-the-badge&logo=android&logoColor=white)](https://music.talkless.co.ke/TALKLESS-TECH.apk)
 
 ![Profile views](https://komarev.com/ghpvc/?username=talkless-tech&color=D4AF37&style=for-the-badge&label=PROFILE+VIEWS)
@@ -42,12 +43,13 @@
 
 | Platform | What it does |
 |---|---|
+| [🤖 hosting.talkless.co.ke](https://hosting.talkless.co.ke) | Bot Hosting — many bots, one dashboard, pair inside the same website |
 | [🔗 pair.talkless.co.ke](https://pair.talkless.co.ke) | Pair WhatsApp, 4-minute code, SESSION_ID privately |
 | [🚀 hub.talkless.co.ke](https://hub.talkless.co.ke) | Deploy bot, coins, 20 days, countdown |
-| [📺 music.talkless.co.ke](https://music.talkless.co.ke) | TV 138, Movies, Music, Scroll, Results, AI Chat |
+| [📺 music.talkless.co.ke](https://music.talkless.co.ke) | TV 332 channels, Movies, Music, Scroll, Results, AI Chat |
 | [🧠 AI Chat](https://music.talkless.co.ke/#ai) | Ask in Kiswahili or English |
-| [⚡ api.talkless.co.ke](https://api.talkless.co.ke) | TALKLESS APIs for developers |
-| [🖥️ panel.talkless.co.ke](https://panel.talkless.co.ke) | Customer bot hosting panel |
+| [🎤 lyrics-web.talkless.cv](https://lyrics-web.talkless.cv) | Lyric code video maker for status |
+| [⚡ api.talkless.co.ke](https://api.talkless.co.ke) | TALKLESS APIs for developers — 164 endpoints |
 | [📲 TALKLESS-TECH.apk](https://music.talkless.co.ke/TALKLESS-TECH.apk) | Android app download |
 
 ## ⭐ 𝗙𝗲𝗮𝘁𝘂𝗿𝗲𝗱 𝗣𝗿𝗼𝗷𝗲𝗰𝘁𝘀
@@ -61,6 +63,10 @@
 | 🧠 Talkless-ai | WhatsApp AI + web/API *(private)* |
 | ⚡ talkless-api | API Hub *(private)* |
 | 📲 talkless-app | Android app, floating TV *(private)* |
+| 🤖 talkless-hosting | Bot Hosting marketplace + dashboard *(private backup)* |
+| 🎤 talkless-lyrics | Lyric code video maker *(private backup)* |
+| ⚔️ TALK-SPAR MD | Fast bot by SPARTA28 # TALKLESS — pair.sparta28.cv |
+| 🌑 SHADOW NEXUS ULTRA | Pair + deploy bot — shadow-nexus.talkless.cv |
 
 ## 🛠️ 𝗧𝗲𝗰𝗵 𝗦𝘁𝗮𝗰𝗸
 
