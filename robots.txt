@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://talkless-tech.github.io/TALKLESS-TECH/sitemap.xml
