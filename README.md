@@ -6,7 +6,7 @@
 
 ### 🤖 WhatsApp Bots • 📺 Live TV • 🎬 Movies • 🎵 Music • 🧠 AI • ⚡ APIs
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=700&color=D4AF37&center=true&vCenter=true&width=720&lines=Building+WhatsApp+bots+from+Kenya+%F0%9F%87%B0%F0%9F%87%AA;Sound+stickers+%E2%80%A2+Autoview+%E2%80%A2+Autolike+%E2%80%A2+Autotyping;332+Live+TV+channels+%E2%80%A2+Stream+%E2%80%A2+Football;Pair+%E2%86%92+Deploy+%E2%86%92+Bot+Online+in+minutes" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=700&color=D4AF37&center=true&vCenter=true&width=720&lines=Building+WhatsApp+bots+from+Kenya+%F0%9F%87%B0%F0%9F%87%AA;Sound+stickers+%E2%80%A2+Autoview+%E2%80%A2+Autolike+%E2%80%A2+Autotyping;332+Live+TV+channels+%E2%80%A2+Stream+%E2%80%A2+Football;Pair+%E2%86%92+Deploy+%E2%86%92+Bot+Online+in+minutes;TALKLESS+AI+%E2%80%A2+Calls+%E2%80%A2+Stickers+%E2%80%A2+Downloads" alt="Typing SVG"/>
 
 [![Pair Bot](https://img.shields.io/badge/🔗_PAIR_BOT-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://pair.talkless.co.ke)
 [![Deploy Hub](https://img.shields.io/badge/🚀_DEPLOY_HUB-7C3AED?style=for-the-badge)](https://hub.talkless.co.ke)
@@ -16,6 +16,7 @@
 [![Lyrics](https://img.shields.io/badge/🎤_LYRICS-F59E0B?style=for-the-badge)](https://lyrics-web.talkless.cv)
 [![App](https://img.shields.io/badge/📲_ANDROID_APP-111827?style=for-the-badge&logo=android&logoColor=white)](https://music.talkless.co.ke/TALKLESS-TECH.apk)
 [![Panel](https://img.shields.io/badge/🖥️_BOT_PANEL-111827?style=for-the-badge)](https://panel.talkless.co.ke)
+[![AI Pair](https://img.shields.io/badge/🧠_AI_PAIR-ALL_COUNTRIES-D4AF37?style=for-the-badge)](https://ai-pair.talkless.cv)
 
 ![Profile views](https://komarev.com/ghpvc/?username=talkless-tech&color=D4AF37&style=for-the-badge&label=PROFILE+VIEWS)
 ![Kenya](https://img.shields.io/badge/🇰🇪_KENYA-D4AF37?style=for-the-badge)
@@ -48,9 +49,10 @@
 | [🔗 pair.talkless.co.ke](https://pair.talkless.co.ke) | Pair WhatsApp, 4-minute code, SESSION_ID privately |
 | [🚀 hub.talkless.co.ke](https://hub.talkless.co.ke) | Deploy bot, coins, 20 days, countdown |
 | [📺 music.talkless.co.ke](https://music.talkless.co.ke) | TV 332 channels, TALKLESS Stream, Movies, Music, Scroll, Results, AI Chat |
+| [🧠 ai-pair.talkless.cv](https://ai-pair.talkless.cv) | Pair TALKLESS AI — all countries can pair |
 | [🧠 AI Chat](https://music.talkless.co.ke/#ai) | Ask in Kiswahili or English |
 | [🎤 lyrics-web.talkless.cv](https://lyrics-web.talkless.cv) | Lyric code video maker for status |
-| [⚡ api.talkless.co.ke](https://api.talkless.co.ke) | TALKLESS APIs for developers — 189 endpoints |
+| [⚡ api.talkless.co.ke](https://api.talkless.co.ke) | TALKLESS APIs for developers — 216 endpoints |
 | [📲 TALKLESS-TECH.apk](https://music.talkless.co.ke/TALKLESS-TECH.apk) | Android app download |
 | [🖥️ panel.talkless.co.ke](https://panel.talkless.co.ke) | Bot hosting panel |
 | [🌍 talkless.cv](https://talkless.cv) | Main website — everything TALKLESS in one place |
@@ -63,7 +65,7 @@
 | 🤖 Prem-xmd | TALKLESS XMD customer bot — sound stickers, status tools, downloaders *(private)* |
 | 🔗 talkless-pair- | Pair + Deploy Hub *(private)* |
 | 📺 Talkless-music | TV, Movies, Music, AI, Football *(private)* |
-| 🧠 Talkless-ai | WhatsApp AI + web/API *(private)* |
+| 🧠 Talkless-ai | WhatsApp AI — human chat, calls, stickers, link downloads, pairing site *(private)* |
 | ⚡ talkless-api | API Hub *(private)* |
 | 📲 talkless-app | Android app, floating TV *(private)* |
 | 🤖 talkless-hosting | Bot Hosting marketplace + dashboard *(private backup)* |
@@ -71,6 +73,17 @@
 | ⚔️ TALK-SPAR MD | Fast bot by SPARTA28 # TALKLESS |
 | ⚽ TALKLESS FOOTBALL | Android football game — 11v11, game plan, penalties *(private backup)* |
 | 🌑 SHADOW NEXUS ULTRA | Pair + deploy bot — shadow-nexus.talkless.cv |
+
+## 🚀 𝗕𝘂𝗶𝗹𝗱𝗶𝗻𝗴 𝗡𝗼𝘄
+
+<div align="center">
+
+🧠 **TALKLESS AI** — pair from any country, human conversation, sticker commands, send a link and it downloads
+🤖 **TALKLESS XMD** — sound stickers, auto view/like status, downloaders
+⚡ **API Hub** — 216 endpoints for developers to add to their bots
+📺 **TV • Stream • Music • Football** — inside one app
+
+</div>
 
 ## 🛠️ 𝗧𝗲𝗰𝗵 𝗦𝘁𝗮𝗰𝗸
 
@@ -92,6 +105,8 @@
 ![Stats](https://github-readme-stats.vercel.app/api?username=talkless-tech&show_icons=true&theme=tokyonight&hide_border=true)
 ![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=talkless-tech&layout=compact&theme=tokyonight&hide_border=true)
 ![Streak](https://streak-stats.demolab.com?user=talkless-tech&theme=tokyonight&hide_border=true)
+
+![Activity](https://github-readme-activity-graph.vercel.app/graph?username=talkless-tech&theme=tokyo-night&hide_border=true&area=true)
 
 </div>
 
