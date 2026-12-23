@@ -41,6 +41,23 @@
 </div>
 
 
+## ⭐ 𝗠𝗮𝗶𝗻 𝗣𝗿𝗼𝗷𝗲𝗰𝘁𝘀
+
+| # | Project | Description |
+|---|---|---|
+| 1 | 🤖 **Prem-xmd** | TALKLESS XMD customer bot — sound stickers, auto view/like status, sticker commands, downloaders *(private)* |
+| 2 | 🧠 **Talkless-ai** | WhatsApp AI — human chat, real calls, stickers, link downloads, all-countries pairing *(private)* |
+| 3 | [📚 **Bailey-s-**](https://github.com/talkless-tech/Bailey-s-) | talkless-baileys WhatsApp library |
+| 4 | 🔗 **talkless-pair-** | Pair + Deploy Hub — pair, deploy, coins, 20 days *(private)* |
+| 5 | 📺 **Talkless-music** | TV 332 channels, Stream, Movies, Music, AI, Football *(private)* |
+| 6 | ⚡ **talkless-api** | API Hub — 216 endpoints for developers *(private)* |
+| 7 | 🤖 **talkless-hosting** | Bot Hosting — many bots, one dashboard *(private backup)* |
+| 8 | 📲 **talkless-app** | Android app, floating TV *(private)* |
+| 9 | 🎤 **talkless-lyrics** | Lyric code video maker *(private backup)* |
+| 10 | ⚽ **TALKLESS FOOTBALL** | Android football game — 11v11, game plan, penalties *(private backup)* |
+| 11 | 🌑 **SHADOW NEXUS ULTRA** | Pair + deploy bot — shadow-nexus.talkless.cv |
+| 12 | ⚔️ **TALK-SPAR MD** | Fast bot by SPARTA28 # TALKLESS |
+
 ## 🌐 𝗟𝗶𝘃𝗲 𝗣𝗹𝗮𝘁𝗳𝗼𝗿𝗺𝘀
 
 | Platform | What it does |
@@ -56,23 +73,6 @@
 | [📲 TALKLESS-TECH.apk](https://music.talkless.co.ke/TALKLESS-TECH.apk) | Android app download |
 | [🖥️ panel.talkless.co.ke](https://panel.talkless.co.ke) | Bot hosting panel |
 | [🌍 talkless.cv](https://talkless.cv) | Main website — everything TALKLESS in one place |
-
-## ⭐ 𝗙𝗲𝗮𝘁𝘂𝗿𝗲𝗱 𝗣𝗿𝗼𝗷𝗲𝗰𝘁𝘀
-
-| Project | Description |
-|---|---|
-| [📚 Bailey-s-](https://github.com/talkless-tech/Bailey-s-) | talkless-baileys WhatsApp library |
-| 🤖 Prem-xmd | TALKLESS XMD customer bot — sound stickers, status tools, downloaders *(private)* |
-| 🔗 talkless-pair- | Pair + Deploy Hub *(private)* |
-| 📺 Talkless-music | TV, Movies, Music, AI, Football *(private)* |
-| 🧠 Talkless-ai | WhatsApp AI — human chat, calls, stickers, link downloads, pairing site *(private)* |
-| ⚡ talkless-api | API Hub *(private)* |
-| 📲 talkless-app | Android app, floating TV *(private)* |
-| 🤖 talkless-hosting | Bot Hosting marketplace + dashboard *(private backup)* |
-| 🎤 talkless-lyrics | Lyric code video maker *(private backup)* |
-| ⚔️ TALK-SPAR MD | Fast bot by SPARTA28 # TALKLESS |
-| ⚽ TALKLESS FOOTBALL | Android football game — 11v11, game plan, penalties *(private backup)* |
-| 🌑 SHADOW NEXUS ULTRA | Pair + deploy bot — shadow-nexus.talkless.cv |
 
 ## 🚀 𝗕𝘂𝗶𝗹𝗱𝗶𝗻𝗴 𝗡𝗼𝘄
 
